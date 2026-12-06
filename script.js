@@ -660,3 +660,37 @@ document.querySelectorAll('.nav-dropdown').forEach(dropdown => {
     if (event.key === 'Escape') { setOpen(false); button.focus(); }
   });
 });
+
+
+/* Vikora shared visitor counter — the API stores the total in PostgreSQL. */
+(() => {
+  const output = document.getElementById('vikora-visitor-count');
+  if (!output) return;
+  const API_BASE = 'https://vikora-visitor-counter.onrender.com';
+  const SESSION_KEY = 'vikora_visitor_counted_v1';
+  const showCount = value => {
+    const count = Number(value);
+    if (Number.isSafeInteger(count) && count >= 0) {
+      output.textContent = new Intl.NumberFormat('en-IN').format(count);
+    } else {
+      output.textContent = 'Unavailable';
+    }
+  };
+  const loadCount = async () => {
+    try {
+      const alreadyCounted = sessionStorage.getItem(SESSION_KEY) === '1';
+      const response = await fetch(API_BASE + (alreadyCounted ? '/api/count' : '/api/visit'), {
+        method: alreadyCounted ? 'GET' : 'POST',
+        headers: { 'Accept': 'application/json' },
+        cache: 'no-store'
+      });
+      if (!response.ok) throw new Error('Visitor count service unavailable');
+      const data = await response.json();
+      if (!alreadyCounted) sessionStorage.setItem(SESSION_KEY, '1');
+      showCount(data.total);
+    } catch {
+      output.textContent = 'Temporarily unavailable';
+    }
+  };
+  loadCount();
+})();
