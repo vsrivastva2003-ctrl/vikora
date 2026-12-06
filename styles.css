@@ -1370,3 +1370,56 @@ main{background:linear-gradient(180deg,#fff 0%,#f7f9fc 46%,#f4f7fb 100%)}
 .cuisine-disclaimer{font-size:9px;color:#87918d;margin:17px 0 0}
 @media(max-width:900px){.product-lineup-grid{grid-template-columns:1fr}.cuisine-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.product-lineup{padding:62px 20px}.product-lineup-heading,.cuisine-heading{display:block}.product-lineup-heading>p,.cuisine-heading>p{margin-top:16px}.product-lineup-card{grid-template-columns:1fr}.product-lineup-image{min-height:220px}.product-lineup-body{padding:22px}.cuisine-showcase{padding:60px 20px}.cuisine-grid{grid-template-columns:1fr 1fr;gap:10px}.cuisine-card img{height:140px}.cuisine-card>div{padding:13px 11px}.cuisine-card h3{font-size:14px}}
+
+
+/* Premium navy / blue / ivory visual refinement */
+:root{--ink:#172b45;--muted:#64758a;--cream:#f4f7fb;--paper:#ffffff;--lime:#d9e8f8;--line:#dfe7f0;--orange:#c69a5b}
+body{background:#f5f7fa;color:#1c3049}
+.site-header{max-width:100%;height:84px;padding:0 max(calc((100% - 1240px)/2),34px);background:rgba(255,255,255,.96);border-bottom:1px solid #e6ebf1;position:sticky;top:0;z-index:30;backdrop-filter:blur(14px)}
+.nav-links{gap:clamp(13px,1.7vw,26px);color:#30445e}
+.nav-links>a:not(.nav-cta):hover,.footer a:hover{color:#2672b8}
+.nav-cta{border-color:#b8cce0;background:#f3f8fd;color:#183958}
+.hero{background:linear-gradient(115deg,#edf4fb 0%,#f7f9fc 54%,#e6eff8 100%);border-radius:0 0 28px 28px}
+.hero h1 em,.section h2 em,.manifesto h2 em,.download-section h2 em,.payment-section h2 em,.contact-section h2 em{color:#367db8}
+.eyebrow{color:#58718d}
+.pulse{background:#4d91c7;box-shadow:0 0 0 4px #4d91c726}
+.button-lime{background:#1f659e!important;color:#fff!important;border:1px solid #1f659e!important;border-radius:5px;box-shadow:0 7px 18px #1f659e20;transition:transform .2s,background .2s}
+.button-lime:hover{background:#174e7b!important;transform:translateY(-2px)}
+.button-outline{border-color:#b9cbdc!important;color:#244b70!important;border-radius:5px}
+.section,.manifesto,.download-section,.payment-section,.contact-section{color:#20354e}
+.product-lineup{max-width:1240px;padding:100px 34px 90px}
+.product-lineup-heading,.cuisine-heading{margin-bottom:42px}
+.product-lineup-heading h2,.cuisine-heading h2{color:#18314e;font-weight:700;letter-spacing:-2.1px}
+.product-lineup-heading h2 em,.cuisine-heading h2 em{color:#397eb5}
+.product-lineup-grid{gap:26px}
+.product-lineup-card{grid-template-columns:1fr;min-height:0;border:1px solid #e0e8f0;border-radius:13px;background:#fff;box-shadow:0 12px 36px #18314e0b;transition:transform .22s,box-shadow .22s}
+.product-lineup-card:hover{transform:translateY(-4px);box-shadow:0 18px 42px #18314e16}
+.product-lineup-image{height:260px;min-height:260px;overflow:hidden}
+.product-lineup-image img{transition:transform .45s}
+.product-lineup-card:hover .product-lineup-image img{transform:scale(1.035)}
+.product-lineup-image span{left:20px;bottom:18px;border-radius:3px;background:#153453eF;padding:8px 12px}
+.product-lineup-body{padding:30px 32px 32px}
+.product-lineup-body h3{font-size:27px;color:#18314e;margin:7px 0 10px}
+.product-lineup-body>p{font-size:13px;line-height:1.8;color:#66788d;max-width:490px}
+.product-lineup-body ul{font-size:12px;line-height:2.05;color:#425a73;margin:4px 0 22px}
+.product-lineup-body li::marker{color:#3e83bb}
+.product-lineup-body .button{margin-top:0;min-height:46px;padding:0 18px}
+.product-lineup-status{font-size:10px;margin-top:14px}
+.cuisine-showcase{background:linear-gradient(135deg,#eaf1f8 0%,#f5f7fa 55%,#e9f0f6 100%);padding:88px max(calc((100% - 1240px)/2),34px)}
+.cuisine-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.cuisine-card{border:1px solid #dfe7ef;border-radius:10px;background:#fff;box-shadow:0 8px 24px #19334e0a;transition:transform .2s,box-shadow .2s}
+.cuisine-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #19334e16}
+.cuisine-card img{height:205px}
+.cuisine-card>div{padding:20px 18px 22px}
+.cuisine-card span{color:#397eb5;font-size:9px;letter-spacing:1.25px}
+.cuisine-card h3{font-size:17px;color:#1c3857;margin:8px 0}
+.cuisine-card p{font-size:11px;line-height:1.8;color:#6c7d8f}
+.cuisine-disclaimer{font-size:10px;color:#77879a;margin-top:22px}
+.restora-download-feature{max-width:1240px;padding:88px 34px}
+.restora-download-photo{border-radius:12px}
+.restora-download-copy h2{color:#18314e}
+.restora-download-copy h2 em{color:#397eb5}
+.restora-download-points span{border-radius:4px;background:#f5f9fd;border-color:#dce7f1;color:#3d5872}
+.restora-download-status{color:#74869a}
+@media(max-width:900px){.site-header{padding:0 22px}.product-lineup{padding:76px 24px}.product-lineup-grid{grid-template-columns:1fr 1fr}.cuisine-showcase{padding:72px 24px}.cuisine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-lineup-image{height:220px;min-height:220px}}
+@media(max-width:650px){.site-header{height:72px}.product-lineup{padding:62px 18px}.product-lineup-grid{grid-template-columns:1fr;gap:18px}.product-lineup-heading h2,.cuisine-heading h2{font-size:36px}.product-lineup-body{padding:23px}.cuisine-showcase{padding:60px 18px}.cuisine-grid{grid-template-columns:1fr 1fr;gap:11px}.cuisine-card img{height:145px}.cuisine-card>div{padding:14px 12px}.cuisine-card h3{font-size:14px}.cuisine-card p{font-size:10px}.restora-download-feature{padding:60px 18px}}
