@@ -1423,3 +1423,11 @@ body{background:#f5f7fa;color:#1c3049}
 .restora-download-status{color:#74869a}
 @media(max-width:900px){.site-header{padding:0 22px}.product-lineup{padding:76px 24px}.product-lineup-grid{grid-template-columns:1fr 1fr}.cuisine-showcase{padding:72px 24px}.cuisine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-lineup-image{height:220px;min-height:220px}}
 @media(max-width:650px){.site-header{height:72px}.product-lineup{padding:62px 18px}.product-lineup-grid{grid-template-columns:1fr;gap:18px}.product-lineup-heading h2,.cuisine-heading h2{font-size:36px}.product-lineup-body{padding:23px}.cuisine-showcase{padding:60px 18px}.cuisine-grid{grid-template-columns:1fr 1fr;gap:11px}.cuisine-card img{height:145px}.cuisine-card>div{padding:14px 12px}.cuisine-card h3{font-size:14px}.cuisine-card p{font-size:10px}.restora-download-feature{padding:60px 18px}}
+
+
+/* Vikora website visitor counter */
+.visitor-counter{display:flex;align-items:center;gap:10px;width:max-content;max-width:100%;margin:24px 0 4px;padding:10px 14px;border:1px solid #dce6f0;border-radius:7px;background:#f7fafd;color:#536b83;font-size:12px;letter-spacing:.02em}
+.visitor-counter-icon{display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:#e6f0f8;color:#2c75ad;font-size:15px}
+.visitor-counter-label{font-weight:600}
+.visitor-counter strong{color:#1d4f79;font-variant-numeric:tabular-nums;font-size:13px}
+@media(max-width:650px){.visitor-counter{margin-top:20px;flex-wrap:wrap}}
