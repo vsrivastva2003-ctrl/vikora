@@ -25,3 +25,10 @@ Open `index.html` in a browser. For local development, any static file server al
 
 ## Important
 The dashboard figures on the homepage are illustrative demo data. Do not present them as real customers or live financial results. Legal pages are not ready-to-publish legal advice. No payment processor, email backend, customer database, or software binary is included in this starter.
+
+
+## RESTORA product page
+- `restora.html` — dedicated RESTORA restaurant and café management product page
+- `restora.css` — responsive RESTORA page styles
+- Homepage navigation links to RESTORA and the enquiry form accepts RESTORA demo/pricing topics.
+- RESTORA feature descriptions are explicitly labelled as planned/development scope; concept dashboard figures are illustrative, not live customer data.
