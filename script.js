@@ -115,6 +115,22 @@ async function sendWebsiteEnquiry(form, type, note) {
   }
 }
 
+// Prefill the Vikora enquiry form when a visitor arrives from the RESTORA product page.
+(() => {
+  const params = new URLSearchParams(window.location.search);
+  const topic = params.get('topic');
+  if (!topic) return;
+  const form = document.querySelector('#contact-form');
+  const topicField = form?.querySelector('select[name="topic"]');
+  const messageField = form?.querySelector('textarea[name="message"]');
+  if (topicField && [...topicField.options].some(option => option.text === topic)) topicField.value = topic;
+  if (messageField && !messageField.value) {
+    messageField.value = topic.startsWith('RESTORA')
+      ? 'I am interested in RESTORA restaurant and café management software. Please share the current development status, planned features, deployment options and buyer next steps.'
+      : '';
+  }
+})();
+
 document.querySelector('#contact-form')?.addEventListener('submit', event => {
   event.preventDefault();
   sendWebsiteEnquiry(event.currentTarget, 'website_contact', 'form-note');
