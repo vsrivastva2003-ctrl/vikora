@@ -3,3 +3,52 @@
 @media(max-width:720px){.r-header{height:70px;padding:0 19px}.r-nav{display:none}.r-mobile-cta{display:inline-flex}.r-hero{display:flex;flex-direction:column;align-items:stretch;padding:58px 22px 50px;gap:30px}.r-hero h1{font-size:44px;letter-spacing:-2.5px}.r-hero-lede{font-size:14px}.r-hero-art{height:310px;margin:5px 8px 0 18px}.r-order-card{left:-15px;top:13px}.r-kitchen-card{right:-13px;bottom:14px;min-width:205px}.r-proof{display:block;padding:20px 22px}.r-proof>span{display:block;margin-bottom:10px}.r-proof div{gap:8px;flex-wrap:wrap;font-size:10px}.r-section{padding:70px 21px}.r-section-heading{display:block;margin-bottom:30px}.r-section-heading>p{margin-top:17px;font-size:12px}.r-section h2,.r-operations h2,.r-preview-copy h2{font-size:37px;letter-spacing:-2px}.r-module-grid{grid-template-columns:1fr 1fr;gap:9px}.r-module{padding:17px 14px;min-height:250px}.r-module h3{font-size:13px}.r-module p{font-size:10px}.r-operations{display:flex;flex-direction:column;padding:60px 21px;gap:32px}.r-operations-image{height:300px;width:100%}.r-preview-section{display:flex;flex-direction:column;align-items:stretch;padding:70px 18px;gap:30px}.r-dash-body{grid-template-columns:82px 1fr}.r-dash-side{padding:12px 6px}.r-dash-side span{font-size:7px;padding:7px 5px}.r-dash-main{padding:14px 10px}.r-dash-greeting h3{font-size:14px}.r-kpi-grid{gap:5px}.r-kpi-grid>div{padding:8px 6px}.r-kpi-grid b{font-size:12px}.r-dash-panels{grid-template-columns:1fr}.r-dash-panel{min-height:105px}.r-order-list p{margin-top:7px}.r-buyers{padding:70px 21px}.r-buyer-grid{grid-template-columns:1fr 1fr;gap:8px}.r-buyer-grid article{padding:17px 13px}.r-buyer-grid h3{font-size:13px}.r-buyer-grid p{font-size:10px}.r-deployment{grid-template-columns:1fr;gap:8px}.r-buyer-cta{display:block;padding:20px}.r-buyer-cta .r-button{margin-top:18px}.r-photo-band{height:360px}.r-photo-band>div{left:22px;right:20px}.r-photo-band h2{font-size:35px;letter-spacing:-1.8px}.r-faq{padding-top:65px;padding-bottom:70px}.r-faq-list summary{font-size:12px}.r-final-cta{padding:70px 20px}.r-final-cta h2{font-size:39px;letter-spacing:-2px}.r-footer{padding:25px 20px;gap:12px}.r-footer>div{width:100%;flex-wrap:wrap}.r-footer>p{width:calc(100% - 170px);margin-right:0}.r-footer>small{margin-top:10px}}
 @media(max-width:390px){.r-module-grid,.r-buyer-grid{grid-template-columns:1fr}.r-module{min-height:0}.r-hero h1{font-size:39px}.r-hero-art{height:260px}.r-order-card{width:195px}.r-dash-sample{font-size:6px}.r-dash-top{padding:0 9px;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+
+/* RESTORA hospitality showcase + readability refinement */
+:root{--r-paper:#f4f3ef;--r-ink:#1b2d3b;--r-muted:#586b79;--r-gold:#e8bd78}
+body{font-size:16px;line-height:1.72;color:#243746}
+.r-nav{font-size:13px}
+.r-hero-lede{font-size:17px;line-height:1.82;color:#e0e7ec}
+.r-hero-note{font-size:12px;line-height:1.65;color:#d0dbe2}
+.r-section-heading>p,.r-operations-copy>p,.r-preview-copy>p{font-size:15px;color:#536777;line-height:1.85}
+.r-module p{font-size:12px;line-height:1.8;color:#586b79}
+.r-module-feature p{color:#d8e1e7}
+.r-module small,.r-honesty-note{font-size:11px}
+.r-steps p,.r-buyer-grid p,.r-deployment p,.r-faq-list details p{font-size:12px;line-height:1.8}
+.r-proof{background:#e4e8e6}
+.r-proof>span{font-size:10px;color:#4c6170}
+.r-proof div{font-size:13px}
+.r-spaces{max-width:1260px;margin:auto;padding:88px 30px 96px}
+.r-spaces-heading{display:flex;justify-content:space-between;align-items:end;gap:42px;margin-bottom:34px}
+.r-spaces-heading h2{font:700 clamp(34px,4vw,48px)/1.14 Manrope,sans-serif;letter-spacing:-2px;color:var(--r-navy);margin:13px 0 0}
+.r-spaces-heading h2 em{font-style:normal;color:#9a713c}
+.r-spaces-heading>p{max-width:410px;margin:0 0 4px;color:#536777;font-size:15px;line-height:1.85}
+.r-spaces-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.r-space-card{height:390px;position:relative;overflow:hidden;border-radius:8px;background:#1b2d3b;box-shadow:0 16px 36px #142b3b18}
+.r-space-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.r-space-card:hover img{transform:scale(1.045)}
+.r-space-overlay{position:absolute;inset:0;background:linear-gradient(180deg,#0c1d2a05 12%,#0c1d2a45 48%,#0c1d2af2 100%)}
+.r-space-content{position:absolute;left:25px;right:22px;bottom:25px;color:white}
+.r-space-content>span{font-size:10px;letter-spacing:1.5px;font-weight:800;color:#f0ca8c}
+.r-space-content h3{font:700 27px/1.18 Manrope,sans-serif;letter-spacing:-.7px;margin:11px 0 9px;color:#fff}
+.r-space-content p{max-width:300px;margin:0;color:#f0f3f5;font-size:13px;line-height:1.65}
+.r-buyer-grid p{color:#d0dbe3}
+.r-final-cta>p{font-size:14px;line-height:1.8;color:#526675}
+.r-faq-list summary{font-size:15px}
+.r-footer>p,.r-footer>div{font-size:11px}
+@media(max-width:900px){.r-spaces-heading{display:block}.r-spaces-heading>p{margin-top:16px}.r-space-card{height:340px}.r-space-content{left:18px;right:16px;bottom:19px}.r-space-content h3{font-size:23px}}
+@media(max-width:720px){
+  .r-spaces{padding:66px 19px 72px}
+  .r-spaces-heading h2{font-size:34px;letter-spacing:-1.6px}
+  .r-spaces-heading>p{font-size:14px}
+  .r-spaces-grid{grid-template-columns:1fr;gap:13px}
+  .r-space-card{height:300px}
+  .r-space-content h3{font-size:25px}
+  .r-space-content p{font-size:13px}
+  .r-module p{font-size:11px}
+  .r-hero-lede{font-size:15px}
+  .r-section-heading>p,.r-operations-copy>p,.r-preview-copy>p{font-size:13px}
+  .r-faq-list summary{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.r-space-card img{transition:none}}
